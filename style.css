@@ -1,0 +1,27 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+main{
+    background-color: plum;
+    margin: 20px;
+    padding: 20px 40px;
+    width: 100%;
+    min-height: 200px;
+    border-radius: 10px;
+    border: 2px solid blueviolet;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    overflow: hidden;
+}
+main:hover {
+    background-color: thistle;
+    transition: background-color 0.3s ease;
+}
+h1::before {
+    content: "👋 ";
+}
+h1 {
+    color: indigo;
+    margin-bottom: 10px;
+}
